@@ -1,0 +1,22 @@
+{
+  "long/M1": {
+    "checkpoint_member": "checkpoints/long/M1/edm.step_200000.pt",
+    "checkpoint_sha256": "3432bd827b9d9a3ddc72d4bfba6cb037c56001e18f7137c0c7dc4a7cfa002c7e",
+    "checkpoint_step": 200000
+  },
+  "long/M6b-C": {
+    "checkpoint_member": "checkpoints/long/M6b-C/edm.pt",
+    "checkpoint_sha256": "277c93813d6710e4a7bb59a93fb8084775924e2420febd140ecc73db27f20017",
+    "checkpoint_step": 200000
+  },
+  "short/M1": {
+    "checkpoint_member": "checkpoints/short/M1/edm.step_400000.pt",
+    "checkpoint_sha256": "a0d39382d9e9e760f250eed251ba33392e3f4efd52367a2fb2973e37846c6aaf",
+    "checkpoint_step": 400000
+  },
+  "short/M6b-C": {
+    "checkpoint_member": "checkpoints/short/M6b-C/edm.step_400000.pt",
+    "checkpoint_sha256": "314356f11099765532cbade7c88e4ca4a4881b8eecac45483ba03514de051032",
+    "checkpoint_step": 400000
+  }
+}

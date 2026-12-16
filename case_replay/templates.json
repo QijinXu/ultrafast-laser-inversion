@@ -1,0 +1,13 @@
+{
+  "long": {
+    "blue_to_red_width_ratio": 2.0,
+    "edge_exponent": 32,
+    "tilt_per_fwhm": 0.5
+  },
+  "short": {
+    "receiver_wing_amplitude": 0.5,
+    "receiver_wing_scale": 2.5,
+    "receiver_safety_factor": 0.9
+  },
+  "origin": "Prespecified analytic shapes for reconstruction of the annotated cases. These dimensionless priors are not fitted inside the compiler. Earlier knowledge of the experiment informed the choice of shape families; this is a retrospective case study."
+}

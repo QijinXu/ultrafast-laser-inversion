@@ -1,0 +1,19 @@
+{
+  "long": {
+    "temporal_fwhm_ps": 34.0,
+    "spectral_fwhm_nm": 12.6,
+    "center_nm": 1568.0,
+    "phase_coefficients": [
+      -1.25,
+      0.06,
+      2.3
+    ]
+  },
+  "short": {
+    "temporal_fwhm_ps": 0.6,
+    "spectral_fwhm_nm": 4.4,
+    "center_nm": 1559.0,
+    "receiver_theta_rad": 1.44,
+    "receiver_phi_rad": 1.4
+  }
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the corresponding manuscript and the specific code and data versions used."
+type: software
+title: "Physics-informed diffusion model-driven multi-configuration parameter inversion for ultrafast pulsed lasers"
+authors:
+  - family-names: Xu
+    given-names: Qijin
+  - family-names: Du
+    given-names: Wei
+  - family-names: Liang
+    given-names: Jianqing
+  - family-names: Zhu
+    given-names: Tao
+  - family-names: Fang
+    given-names: Chenghao
+  - family-names: Liang
+    given-names: Jiye
+version: "2026.12.16"
+

@@ -1,0 +1,42 @@
+{
+  "ac_angle_rad": 1.44120459541196,
+  "ac_phase_rad": 1.3994904731467828,
+  "ase_nsp": 1.5,
+  "attenuation_db_m": 0.0002,
+  "axis_rotation_rad": 0.3461863717267518,
+  "beat_length_m": 3.8067764937732598,
+  "beta2_ps2_m": [
+    -0.014171138664868473,
+    -0.021277930340735555
+  ],
+  "beta3_ps3_m": [
+    5e-05,
+    0.0001288553002077363
+  ],
+  "dgd_ps_m": 0.0013663114473501023,
+  "edf_reference_m": 0.4093001747937448,
+  "extra_loss_db": 0.39973912364230335,
+  "gain_bandwidth_nm": 27.156290159285042,
+  "gain_center_nm": 1559.3176395755718,
+  "gain_reference_db_m": 31.16519367696482,
+  "gain_saturation_energy_pJ": 52.82496253187656,
+  "gamma_W_inv_m": [
+    0.0010400678147353673,
+    0.001281818448494359
+  ],
+  "group_indices": [
+    1.4682,
+    1.4682
+  ],
+  "initial_energy_pJ": 0.0001,
+  "pc_retardance_rad": 1.3016147242859006,
+  "pdl_axis_rad": 0.5343198120211561,
+  "pdl_db": 0.14456010460853577,
+  "pump_nm": 980.0,
+  "pump_reference_mW": 100.0,
+  "reference_wavelength_nm": 1559.293214054084,
+  "sa_depth": 0.13048591196537018,
+  "sa_nonsaturable_loss": 0.2,
+  "sa_recovery_ps": 0.22520276457071306,
+  "sa_saturation_power_W": 59.475951194763184
+}
