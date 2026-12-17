@@ -1,0 +1,1706 @@
+[
+  {
+    "path": "long_cavity/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/dispersion_compatibility.py",
+    "sha256": "e730d2324c63abd13b68e63a3b9df5e7623e669dc877bcd80e84515b4b660539"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/dispersion_inverse.py",
+    "sha256": "1757676c3551b1b78c095b354efc0cb903bf2d84922f1458191c5798836edcdb"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/dispersion_multisupervision.py",
+    "sha256": "7eb5f5f9e40190cf7989bb72effcd45822d972fb96e896adc5591d73387494c0"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/real_laser_scan.py",
+    "sha256": "e225b0ab08db102e5cc264053cf98aaa05220a3dd11ac654aee03c2ba4cefda3"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "long_cavity/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "long_cavity/laser_inv/evaluation/__init__.py",
+    "sha256": "844f13aa44c000a50d0b28013111524f6be1980075cc275a8a296f1b8a19179c"
+  },
+  {
+    "path": "long_cavity/laser_inv/evaluation/dispersion.py",
+    "sha256": "897daac121a4b9643f5cc7c69849b8410e6fd3680e00c4171f79c4bb0e4aa181"
+  },
+  {
+    "path": "long_cavity/laser_inv/evaluation/dispersion_freeze.py",
+    "sha256": "de210c0f119f00b5bea3e7d775c1bed82a68b2fd10f443ba9db14538e58c72c6"
+  },
+  {
+    "path": "long_cavity/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "long_cavity/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "long_cavity/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "long_cavity/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "long_cavity/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "long_cavity/laser_inv/release/__init__.py",
+    "sha256": "a4978ab126cad850f35c259648fffee9cd8f605cc3c7ddf4b22436ef4bab8c1f"
+  },
+  {
+    "path": "long_cavity/laser_inv/release/manifest.py",
+    "sha256": "56689e69b5a5d3b2b491ed7dcc740a702a3061377002e4b2debf29ffbd0b7b5e"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "e95b589722766e9af2a1082ef831e671005bc9ed9aca66373755a1fb2f8a4320"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "long_cavity/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "long_cavity/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "long_cavity/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "long_cavity/laser_inv/training/dispersion_physics.py",
+    "sha256": "4378276b5b9f4d751d3df4ff602a27232749cf0ad6cb9bb2cf5e5106c1c7cb7d"
+  },
+  {
+    "path": "long_cavity/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "long_cavity/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "long_cavity/scripts/audit_dispersion_dataset.py",
+    "sha256": "8131d75ad6b82f5f1f5b626c901b95cf3362df16c3c69b1355fbec4290f0fddf"
+  },
+  {
+    "path": "long_cavity/scripts/benchmark_dispersion_oc_batch.py",
+    "sha256": "1e519c79715fe78520d2b9b77f9aafb612e92144f79ac78e42a1a5c4505508ca"
+  },
+  {
+    "path": "long_cavity/scripts/build_dispersion_compatible_labels.py",
+    "sha256": "5e3284497121dab25aacc0667d26301f48028ceeea2e14f505b90f672c029d81"
+  },
+  {
+    "path": "long_cavity/scripts/build_dispersion_freeze_manifest.py",
+    "sha256": "6e9acd8c7c9940fd4b702d83c66deaa84ce0343780c4ba85d22e1d9fc043e2de"
+  },
+  {
+    "path": "long_cavity/scripts/build_dispersion_test_manifest.py",
+    "sha256": "5c7ebcd3e6c8396f7fdc71cc73625710eb1fdbcf84bdb7649f0d53779ed674be"
+  },
+  {
+    "path": "long_cavity/scripts/evaluate_dispersion_candidates.py",
+    "sha256": "80eb3f2d2f62796dd81d51ceeddf673ba5df2f724d726947c5baad2eac7fa34c"
+  },
+  {
+    "path": "long_cavity/scripts/evaluate_dispersion_condition_shuffle.py",
+    "sha256": "15b031769c2120b2da7597efb83ae22f03b2bc6549ad306225c3fe00f42d055b"
+  },
+  {
+    "path": "long_cavity/scripts/launch_dispersion_dataset.py",
+    "sha256": "eb1424bbbd76b483d9ba58ba394e85c1a1bd4d22fa58926247d1507733ecb8e4"
+  },
+  {
+    "path": "long_cavity/scripts/run_dispersion_physics_gate.py",
+    "sha256": "cbc8666909afbfc8d1f621ada1310cba533141769913776ad8317029845defb5"
+  },
+  {
+    "path": "long_cavity/scripts/run_dispersion_reference_smoke.py",
+    "sha256": "f1df12d5d5917892e8fc2431bdd2a1ed3124a7cfc6dfe8902d065081e7ac6826"
+  },
+  {
+    "path": "long_cavity/scripts/select_dispersion_single_baseline.py",
+    "sha256": "d40fd6ac197530a91e502a5168529904df4e36fea57c5068d3bb52a48dc31c57"
+  },
+  {
+    "path": "long_cavity/scripts/train_dispersion_inverse.py",
+    "sha256": "b7c2978ea8834107092749acae95765dee4db00c68eb78401c52b81aa8446bf1"
+  },
+  {
+    "path": "long_cavity/scripts/train_dispersion_physics.py",
+    "sha256": "67da787c4937372c33aa04c27225a9032adfdf823ad3b5ca89425054891c1dac"
+  },
+  {
+    "path": "long_cavity/tests/data/test_dispersion_compatibility.py",
+    "sha256": "d6b16d91a8180da5a36a723f86138a494f9d1d530b30e9bde4d5f65b90a03be0"
+  },
+  {
+    "path": "long_cavity/tests/data/test_dispersion_design.py",
+    "sha256": "bb937af8412e2be90fe7d7645a9041b7966f70b674d1769117074cac38b89734"
+  },
+  {
+    "path": "long_cavity/tests/data/test_dispersion_inverse.py",
+    "sha256": "27984f1feb8e74cd3963c352e874a2a16e037cf4865c5c06e8afc9678f9ff2a5"
+  },
+  {
+    "path": "long_cavity/tests/data/test_dispersion_multisupervision.py",
+    "sha256": "5d2aaa3ee76732054628df66b4e2592c59aa52db8227b482db414af0e92d39f4"
+  },
+  {
+    "path": "long_cavity/tests/data/test_dispersion_store.py",
+    "sha256": "774672c5a43d2121c63d3b8da569e4d1509527145849fb857debb4e21b445562"
+  },
+  {
+    "path": "long_cavity/tests/model/test_dispersion_candidate_metrics.py",
+    "sha256": "6565c33af04a1aad09077d38867e745447bab3cc569b7231c3925e4c9e60b7fd"
+  },
+  {
+    "path": "long_cavity/tests/model/test_dispersion_freeze.py",
+    "sha256": "0a23ac160c7e954a2822c46489b80b763fb0d0fc943a5855a2623cab98a11ae1"
+  },
+  {
+    "path": "long_cavity/tests/model/test_dispersion_physics_training.py",
+    "sha256": "240bb2e6a944349a074a94f07c7d1071c2bc5d817de57e13e780601bb10d6287"
+  },
+  {
+    "path": "long_cavity/tests/model/test_dispersion_posterior.py",
+    "sha256": "55a956d5a4e88bc96c816c9fa3e7a5a0d6c15af6a96807a56ea5231c1d259ac9"
+  },
+  {
+    "path": "long_cavity/tests/scripts/test_dispersion_dataset_cli.py",
+    "sha256": "e6a6ebd51060d56d05e7024798ab8f117be1863c449eaa8498b5bb2ff6637974"
+  },
+  {
+    "path": "long_cavity/tests/scripts/test_dispersion_multisupervision_training.py",
+    "sha256": "4cbcd7507563503736f729c2f061dc4548bd262c5c442a5d367a755399d0c038"
+  },
+  {
+    "path": "long_cavity/tests/scripts/test_dispersion_oc_batch_benchmark.py",
+    "sha256": "60411ced01b2404e7bbab697ea2859c03a20414d49b7819eaf1ef4922cd8e030"
+  },
+  {
+    "path": "long_cavity/tests/scripts/test_evaluate_dispersion_candidates.py",
+    "sha256": "21b21a024bf303a9777369026c6bd176df1022758cf13a292a3dcccd361e1f9a"
+  },
+  {
+    "path": "long_cavity/tests/scripts/test_train_dispersion_inverse.py",
+    "sha256": "6ae6d37e2c3c1a43cf0a672b88bc93320ddcfd34ab48bfa6e1a1ac1a31666315"
+  },
+  {
+    "path": "long_cavity/tests/simulator/test_dispersion_laser_contract.py",
+    "sha256": "03ac883248be23397573be8fa3d3091643246a16696d6ecb0c3191fe6e27606c"
+  },
+  {
+    "path": "long_cavity/tests/simulator/test_dispersion_laser_forward.py",
+    "sha256": "4caa58552230575116f04699cbfa0b32b029609b7b40195ff53d374717ab230b"
+  },
+  {
+    "path": "long_cavity/tests/simulator/test_dispersion_physics_grad.py",
+    "sha256": "78f49865f134be3106407706acfb7755e0e323548c1dc75beab449030a533c84"
+  },
+  {
+    "path": "long_data/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "long_data/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "long_data/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "long_data/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "long_data/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "long_data/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "long_data/laser_inv/data/dispersion_inverse.py",
+    "sha256": "ddce963d80a6231c02ccc15b4202be3754f9c1d0e78ecc4d13c22977ac323af6"
+  },
+  {
+    "path": "long_data/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "long_data/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "long_data/laser_inv/data/real_laser_scan.py",
+    "sha256": "7ac187c14ed20a5e077bf27743dfca67876a1e10ee5a3a31c1867a33bbc7b3af"
+  },
+  {
+    "path": "long_data/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "long_data/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "long_data/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "long_data/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "long_data/laser_inv/evaluation/__init__.py",
+    "sha256": "42b6e3afc4dffa9e79b3bd01c5e6b95d36ab4f36b29f3397ae0f9eebe8719ca4"
+  },
+  {
+    "path": "long_data/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "long_data/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "long_data/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "long_data/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "long_data/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "long_data/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "long_data/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "long_data/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "long_data/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "long_data/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "long_data/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "long_data/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "long_data/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "long_data/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "long_data/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "long_data/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "f5b5465dc4cc208269948b71b4e1111a2d4a8770b53ef88a1f7b02b81b001cf5"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "long_data/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "long_data/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "long_data/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "long_data/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "long_data/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "long_data/scripts/audit_dispersion_dataset.py",
+    "sha256": "8131d75ad6b82f5f1f5b626c901b95cf3362df16c3c69b1355fbec4290f0fddf"
+  },
+  {
+    "path": "long_data/scripts/benchmark_dispersion_oc_batch.py",
+    "sha256": "1e519c79715fe78520d2b9b77f9aafb612e92144f79ac78e42a1a5c4505508ca"
+  },
+  {
+    "path": "long_data/scripts/launch_dispersion_dataset.py",
+    "sha256": "eb1424bbbd76b483d9ba58ba394e85c1a1bd4d22fa58926247d1507733ecb8e4"
+  },
+  {
+    "path": "long_data/scripts/run_dispersion_reference_smoke.py",
+    "sha256": "f1df12d5d5917892e8fc2431bdd2a1ed3124a7cfc6dfe8902d065081e7ac6826"
+  },
+  {
+    "path": "long_data/scripts/train_dispersion_inverse.py",
+    "sha256": "144b884a1e771b435254dc9f0a41fbcc1ad1b85fcc204ef8c9124f5b12b130c4"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/__init__.py",
+    "sha256": "8325b927385750e19e826ccfad5f7e701be8c7a937b5feaca4ccb96703a8d4f2"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/adjustable.py",
+    "sha256": "48f11963763202050553e0c9b5cb800d08c4f7b69aa19c4c913f0357cb27b42f"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/contracts.py",
+    "sha256": "dfd62db0239c91f5e21d116e80639b342733f198d81269331371d2ac26c5bddb"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/device_catalog.py",
+    "sha256": "23a81ddaa00ebb3979d652d9ec2f7201794c310e47607db517ad6417752d5256"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/dispersion_compatibility.py",
+    "sha256": "7b9cb97f592c0e4c857a92d5cccd52fd92e4c86ec42a26cad0403bf5366d50c0"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/dispersion_design.py",
+    "sha256": "f3d0ee174dbe76ac9ee4ec324776af80258d027dba8c53494bad7edfd1ebe6ba"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/dispersion_inverse.py",
+    "sha256": "559f15898df39cd00fb5f8f1fb338b5456ab2ab2df96e47b674c7a180a0ef143"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/dispersion_multisupervision.py",
+    "sha256": "7eb5f5f9e40190cf7989bb72effcd45822d972fb96e896adc5591d73387494c0"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/dispersion_store.py",
+    "sha256": "a069d8c1ce1d6f8f3faf139c2b0e2575727c2c4d993cd0b473eebab184217f21"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/raw_store.py",
+    "sha256": "a2dc7b3b0b012078ebaaef7de7033f36686ffce432d2bae4f8af21df113a237f"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/real_laser_scan.py",
+    "sha256": "a49b01511b612f62411da8f2b4aaba9942637c50158931670a62ee65fda96972"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/single_pulse_design.py",
+    "sha256": "6f5edf92e4330913e03f5934015c7a3663f7982a5bc99eb77f2aa10197815504"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/single_pulse_store.py",
+    "sha256": "ba767adde970017492409ce12efcf06f2114e4ef252e59a7e4c6cee5fbfcb192"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/task_a_sampling.py",
+    "sha256": "e2980306322867a9266437b09648d50d4f4172bc04fe388f3595b24fad417ad5"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/data/ten_oc.py",
+    "sha256": "a98dcc95ec7b3c3eb5fb9162321db73fb9d7ea4eb6aa2ef211e2190c4db95ad6"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/evaluation/__init__.py",
+    "sha256": "f7c8d77fbc4a4b1f65f251d22087c4b4953637d1e76d7fafa3a54a96ea8b0df3"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/evaluation/dispersion.py",
+    "sha256": "ff8f8a3577ce486f098a2ad225823276cd1eaea82c58c3987dee0e0ba2170084"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/evaluation/dispersion_freeze.py",
+    "sha256": "4c33197c485c89c5f896bab5d944350a04fe62a452179f1171fd16cc895d27cf"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/evaluation/task_a.py",
+    "sha256": "044a707487ecc8d20593bc31c269e1ac8f8f153502c0fcfde9875f1f31626390"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/__init__.py",
+    "sha256": "7f54d9aa9ba43c93ee2f1dd1ad8c8e3f1c753ce8321751b206c6e5f1e80461de"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/adjustable.py",
+    "sha256": "6ef9b804a43c9de0af6c3f8b1829dd9d9ae5e1479a3c87265748ee57c92a4aa2"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/adjustable_v3.py",
+    "sha256": "44cc10f5ce6f38267bff405d348021dac38946bf16fa371c979b898941c13d05"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/conditional_mlp.py",
+    "sha256": "89afd24df3a5526a53fc37c9d87b49faf068e3cf06e64f449889128248426481"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/device_setup.py",
+    "sha256": "8356a0d59174d1957cbe27e879bc002038f9fcd29f129078593d07fdffa1745c"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/dispersion_posterior.py",
+    "sha256": "30d6aa4f0b7a580a6ae493a769f31955f42c5ee8fe9c694cc3b8c87585ba1dce"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "61f711fe6cc04103c9d2d6a77c21ac7969dd36e88c3d5794e7fcba13b3039fac"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/edm.py",
+    "sha256": "c9d40ba994f7941ecd8a9721b7d00ffdd632b32206e6c6d9c7a0fe090bdaaf65"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/hybrid.py",
+    "sha256": "a8f530231253ed38875c157441d45fdb6b6aec32a6f5790b1914a572b93d7dcc"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/ilr4m.py",
+    "sha256": "63ffdfb744e54db6eb10bf3243f67481a98b9539cf598d57ba38a9188c6b76d9"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/posterior_diffusion.py",
+    "sha256": "2bf682c00ae45b562411ab16f5e15ec4572c8069478296b98a866c5ec4ceda9a"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/model/rectified_flow.py",
+    "sha256": "b0f90917800844a1481caf33374b0efdbb170550b09a5b213138a7ac21c6cda1"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/physics/__init__.py",
+    "sha256": "f00bd960fcba364202a8d3a194cbe625b6eca78ac036a8e4466c4436ddca7d51"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/physics/measurement_operators.py",
+    "sha256": "30197bc938b6fd3903b4494b91b0c9d2cc08699093db4bf5065d49f8fd796029"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/physics/observables.py",
+    "sha256": "cb96561e97a1a440cdd3bbc0106c3bfcba94f4474d289e2bd8b455086dd96732"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/__init__.py",
+    "sha256": "2695ef8b3b893361e7345c9cda0f180d3c8063005049453abae5dfd6df09071a"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/convergence.py",
+    "sha256": "6c3abe4c8d71040b56e95fcaaf08298f0a4f6dcca8820bafcc36891be0b1dbd1"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "2e4c2bace1c7c7c7e0c0091f76e2ccd5d853caf0e580c3a8239b71da2c575b38"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/four_length.py",
+    "sha256": "7004681c681f10f884f60c016e4cc42ad158ec38470fc011475f74e99ed4d3a8"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "b053a5ce24cb1648a028d2861904141fd40ecf4aa008ada99c0ac13dbb812b85"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "f4e654dae5d2e75caec9a13c223988ac192cb82f82f4a0a8aac51a75662a454d"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/single_pulse.py",
+    "sha256": "3f4726ec49254206fa5d19b008e543b5d2e8c7af4417cae314878c8a93ae9780"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/simulator/torch_four_length.py",
+    "sha256": "9313f304639b92aa4d117b748ffecb833380feeb971c05a6cd15f89b408eb887"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/training/__init__.py",
+    "sha256": "9a1dd515c5d85a685d0c8fc46bd888a32ed9794d439e1394a677a95100f6e39e"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/training/continuous.py",
+    "sha256": "b32312a6d04934d13f5acf1b339df077d8f0f9a2a3be8ab7af212aac88b8de64"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/training/dispersion_physics.py",
+    "sha256": "4378276b5b9f4d751d3df4ff602a27232749cf0ad6cb9bb2cf5e5106c1c7cb7d"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/training/hybrid.py",
+    "sha256": "fc1c8c94d56fd15afc909afed3c8452eca48667b6728f1d047df23ac753f377e"
+  },
+  {
+    "path": "long_multi_instance/laser_inv/training/task_a_single.py",
+    "sha256": "0fca3b3bf46626c1ed421f3da04d4bae2afaae739131329d48a2b11dc954ce0b"
+  },
+  {
+    "path": "long_multi_instance/scripts/audit_dispersion_dataset.py",
+    "sha256": "c5bf80af506d37024ab45625055731070516c41d58fe44b1d61da6db5ee50c5c"
+  },
+  {
+    "path": "long_multi_instance/scripts/benchmark_dispersion_oc_batch.py",
+    "sha256": "3cbe6f71fee45f4a89fcdf4d2f7d9dc35acf2ecb770f7f3fa5e5d76f28de5c12"
+  },
+  {
+    "path": "long_multi_instance/scripts/build_dispersion_compatible_labels.py",
+    "sha256": "73f060cd2cede99c0bfc6915d9067e407a40ab3f163bb94b47d7424235e07220"
+  },
+  {
+    "path": "long_multi_instance/scripts/build_dispersion_freeze_manifest.py",
+    "sha256": "43434deaf24b8b7394bfed3e490299ed7338ff4d1c127b1ac374383cffd07e8c"
+  },
+  {
+    "path": "long_multi_instance/scripts/evaluate_dispersion_candidates.py",
+    "sha256": "6d901d36a6820ca14246427bdd9e450f885e9cc4f82d57cf9b51a05bbbf7dd41"
+  },
+  {
+    "path": "long_multi_instance/scripts/evaluate_dispersion_condition_shuffle.py",
+    "sha256": "87c7768b1aa8ec2b2d545cfbc0b0f0582b17ca607dba5f307e3b3f7ddf694a9f"
+  },
+  {
+    "path": "long_multi_instance/scripts/launch_dispersion_dataset.py",
+    "sha256": "1b4630f4653b11ac9149f6ef5526f81e5a99a6df02c83b7f5019592754eb7ae5"
+  },
+  {
+    "path": "long_multi_instance/scripts/run_dispersion_physics_gate.py",
+    "sha256": "16334952215b9e854399959fe3bc2e9c8cc19877ace57ece99f1bb2e2a208451"
+  },
+  {
+    "path": "long_multi_instance/scripts/run_dispersion_reference_smoke.py",
+    "sha256": "3d7b6ea22db83d0fdc2dbb7a852c695c9333f66f6f05af01d273877508730811"
+  },
+  {
+    "path": "long_multi_instance/scripts/select_dispersion_single_baseline.py",
+    "sha256": "ef64b35be092ad9a9fd5d381b61ab67702a9ac210664d40f693df03193246212"
+  },
+  {
+    "path": "long_multi_instance/scripts/train_dispersion_inverse.py",
+    "sha256": "2c806c1ac518f3d45c079d3b226343c641fe053ded6de82df73db479659e8412"
+  },
+  {
+    "path": "long_multi_instance/scripts/train_dispersion_physics.py",
+    "sha256": "67da787c4937372c33aa04c27225a9032adfdf823ad3b5ca89425054891c1dac"
+  },
+  {
+    "path": "long_pretrain/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/dispersion_inverse.py",
+    "sha256": "ddce963d80a6231c02ccc15b4202be3754f9c1d0e78ecc4d13c22977ac323af6"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/real_laser_scan.py",
+    "sha256": "e225b0ab08db102e5cc264053cf98aaa05220a3dd11ac654aee03c2ba4cefda3"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "long_pretrain/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "long_pretrain/laser_inv/evaluation/__init__.py",
+    "sha256": "42b6e3afc4dffa9e79b3bd01c5e6b95d36ab4f36b29f3397ae0f9eebe8719ca4"
+  },
+  {
+    "path": "long_pretrain/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "long_pretrain/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "long_pretrain/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "long_pretrain/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "long_pretrain/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "f5b5465dc4cc208269948b71b4e1111a2d4a8770b53ef88a1f7b02b81b001cf5"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "long_pretrain/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "long_pretrain/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "long_pretrain/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "long_pretrain/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "long_pretrain/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "long_pretrain/scripts/audit_dispersion_dataset.py",
+    "sha256": "8131d75ad6b82f5f1f5b626c901b95cf3362df16c3c69b1355fbec4290f0fddf"
+  },
+  {
+    "path": "long_pretrain/scripts/benchmark_dispersion_oc_batch.py",
+    "sha256": "1e519c79715fe78520d2b9b77f9aafb612e92144f79ac78e42a1a5c4505508ca"
+  },
+  {
+    "path": "long_pretrain/scripts/evaluate_dispersion_condition_shuffle.py",
+    "sha256": "15b031769c2120b2da7597efb83ae22f03b2bc6549ad306225c3fe00f42d055b"
+  },
+  {
+    "path": "long_pretrain/scripts/launch_dispersion_dataset.py",
+    "sha256": "eb1424bbbd76b483d9ba58ba394e85c1a1bd4d22fa58926247d1507733ecb8e4"
+  },
+  {
+    "path": "long_pretrain/scripts/run_dispersion_reference_smoke.py",
+    "sha256": "f1df12d5d5917892e8fc2431bdd2a1ed3124a7cfc6dfe8902d065081e7ac6826"
+  },
+  {
+    "path": "long_pretrain/scripts/train_dispersion_inverse.py",
+    "sha256": "d0f396c2a3ade955de3300f941469d87a363c922bac14628dbfbb7413069eb16"
+  },
+  {
+    "path": "long_single_instance/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/dispersion_inverse.py",
+    "sha256": "3f9adee1a3611453780c4758196441c92f6c855196e47b95f5ba5e94882602e3"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/real_laser_scan.py",
+    "sha256": "e225b0ab08db102e5cc264053cf98aaa05220a3dd11ac654aee03c2ba4cefda3"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "long_single_instance/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/evaluation/__init__.py",
+    "sha256": "844f13aa44c000a50d0b28013111524f6be1980075cc275a8a296f1b8a19179c"
+  },
+  {
+    "path": "long_single_instance/laser_inv/evaluation/dispersion.py",
+    "sha256": "897daac121a4b9643f5cc7c69849b8410e6fd3680e00c4171f79c4bb0e4aa181"
+  },
+  {
+    "path": "long_single_instance/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "long_single_instance/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "long_single_instance/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "long_single_instance/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "long_single_instance/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "e95b589722766e9af2a1082ef831e671005bc9ed9aca66373755a1fb2f8a4320"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "long_single_instance/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "long_single_instance/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "long_single_instance/laser_inv/training/dispersion_physics.py",
+    "sha256": "ae1fdac16b5b886aed8ef9b7256861e40d8c7ea5566776855cc3b2bfb07022c9"
+  },
+  {
+    "path": "long_single_instance/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "long_single_instance/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "long_single_instance/scripts/audit_dispersion_dataset.py",
+    "sha256": "8131d75ad6b82f5f1f5b626c901b95cf3362df16c3c69b1355fbec4290f0fddf"
+  },
+  {
+    "path": "long_single_instance/scripts/benchmark_dispersion_oc_batch.py",
+    "sha256": "1e519c79715fe78520d2b9b77f9aafb612e92144f79ac78e42a1a5c4505508ca"
+  },
+  {
+    "path": "long_single_instance/scripts/evaluate_dispersion_candidates.py",
+    "sha256": "4ef11551653f09facf494e6d7be44a51b938cf0934fd22af902c43dc689c0c76"
+  },
+  {
+    "path": "long_single_instance/scripts/evaluate_dispersion_condition_shuffle.py",
+    "sha256": "15b031769c2120b2da7597efb83ae22f03b2bc6549ad306225c3fe00f42d055b"
+  },
+  {
+    "path": "long_single_instance/scripts/launch_dispersion_dataset.py",
+    "sha256": "eb1424bbbd76b483d9ba58ba394e85c1a1bd4d22fa58926247d1507733ecb8e4"
+  },
+  {
+    "path": "long_single_instance/scripts/run_dispersion_physics_gate.py",
+    "sha256": "cbc8666909afbfc8d1f621ada1310cba533141769913776ad8317029845defb5"
+  },
+  {
+    "path": "long_single_instance/scripts/run_dispersion_reference_smoke.py",
+    "sha256": "f1df12d5d5917892e8fc2431bdd2a1ed3124a7cfc6dfe8902d065081e7ac6826"
+  },
+  {
+    "path": "long_single_instance/scripts/train_dispersion_inverse.py",
+    "sha256": "b8d7ee97e8710f055ef2f3a3ffc2727090ef9098aa2829fad7ac5b86f4e11aeb"
+  },
+  {
+    "path": "long_single_instance/scripts/train_dispersion_physics.py",
+    "sha256": "3b3c466912e412d81628c61798a4540bd25e81e9c54909ae18279b536f619b85"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/dispersion_compatibility.py",
+    "sha256": "e730d2324c63abd13b68e63a3b9df5e7623e669dc877bcd80e84515b4b660539"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/dispersion_inverse.py",
+    "sha256": "1757676c3551b1b78c095b354efc0cb903bf2d84922f1458191c5798836edcdb"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/dispersion_multisupervision.py",
+    "sha256": "7eb5f5f9e40190cf7989bb72effcd45822d972fb96e896adc5591d73387494c0"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/real_laser_scan.py",
+    "sha256": "e225b0ab08db102e5cc264053cf98aaa05220a3dd11ac654aee03c2ba4cefda3"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/second_dataset.py",
+    "sha256": "1b663b5c9efa82f99aff5e58e6be92d6d38b5f897dc7e6def50db043a83385fc"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/second_dataset_compatibility.py",
+    "sha256": "178eaf0af2bf2b19795ee54719c360982a253e408f8c1bebf9d50325a055b2d6"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/second_dataset_inverse.py",
+    "sha256": "4064ab08355989d065522255c09df62e4b82cac388e5ab864e61fc1356419e7e"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/second_dataset_multisupervision.py",
+    "sha256": "c1940b7ccb0e1297eebe6199460f7adc438754f0f386134aeaba70390d6eb61c"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/evaluation/__init__.py",
+    "sha256": "844f13aa44c000a50d0b28013111524f6be1980075cc275a8a296f1b8a19179c"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/evaluation/dispersion.py",
+    "sha256": "897daac121a4b9643f5cc7c69849b8410e6fd3680e00c4171f79c4bb0e4aa181"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/evaluation/dispersion_freeze.py",
+    "sha256": "de210c0f119f00b5bea3e7d775c1bed82a68b2fd10f443ba9db14538e58c72c6"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/model/second_dataset_posterior.py",
+    "sha256": "6e755d68f54c5cf944b64900f3346a2d88de3e531db833bc1c0da13964a603ce"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/release/__init__.py",
+    "sha256": "a4978ab126cad850f35c259648fffee9cd8f605cc3c7ddf4b22436ef4bab8c1f"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/release/manifest.py",
+    "sha256": "56689e69b5a5d3b2b491ed7dcc740a702a3061377002e4b2debf29ffbd0b7b5e"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/cnt_laser_torch.py",
+    "sha256": "21a3f79171fb9e884f4efa13da0520411eab5b0b7acef6d6ccb8415f78a49161"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "e95b589722766e9af2a1082ef831e671005bc9ed9aca66373755a1fb2f8a4320"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/training/dispersion_physics.py",
+    "sha256": "4378276b5b9f4d751d3df4ff602a27232749cf0ad6cb9bb2cf5e5106c1c7cb7d"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/build_second_dataset_compatible_labels.py",
+    "sha256": "6d7460f00a4453012c4374189869343728449c976eacf142203f2b68718e0153"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/build_second_dataset_test_manifest.py",
+    "sha256": "9e7787ce236d5fd50c051e00dfdc527cc47c1530af5bb51de713619cd3781bc7"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/cache_second_dataset_steady_states.py",
+    "sha256": "dc3e2414ceb477555e87f61d55a836fe2db3df58f3b028a9a2f76f74fdd272e2"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/cap_second_dataset_compatible_labels.py",
+    "sha256": "8db30cecfe8e8f5fedc2bb5b000ddb6f67508667bda0b873df2719de0e7bf0ce"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/evaluate_second_dataset_candidates.py",
+    "sha256": "6d389746864812d5722a2bc7d7d113fb58e178f5be5ecf32ab558dc6379f2de8"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/freeze_second_dataset_pilot.py",
+    "sha256": "fb2b878d3985d4f4d0d29ec2545d785c5d776082f95564994a98d6f04974d4ad"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/run_second_dataset_formal.py",
+    "sha256": "a9b1b2d202cfd452f5bf7283291a223f78c3c010eef3b3a06804782c2b95a6ae"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/run_second_dataset_pilot.py",
+    "sha256": "dc86292a009db7c782b62ff8239a2dc7da1a422d8e40bc06045aaae2da0561a7"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/run_second_dataset_provisional.py",
+    "sha256": "260289f7baf722bdbac216c8705fa0271c4fefc77f0ac79d0404c084bde69bc4"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/run_second_dataset_reference.py",
+    "sha256": "32bb011abac5bdd2b6dff458d4e0924d98b97ac6313a8912477bfb6eab6e0b2d"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/train_dispersion_inverse.py",
+    "sha256": "b7c2978ea8834107092749acae95765dee4db00c68eb78401c52b81aa8446bf1"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/train_second_dataset_inverse.py",
+    "sha256": "9d6d0b300cec541624a4e70a68f4e5b9acadd743ddf9a4cd993b35cccf6e4474"
+  },
+  {
+    "path": "short_cavity/four-meter-task-a-working/scripts/train_second_dataset_multisupervision.py",
+    "sha256": "b56c127f8a1a7e784457f229929944b66191f136a24e67790f0fe96d78f1fe30"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/__init__.py",
+    "sha256": "b5f9639dc28b427a867e274494247780fa7005f307c0d206affea5d35aef5e70"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/__init__.py",
+    "sha256": "2559ea2a93143e7e3af773d642cc6f18bb178559365b58d1ec3e75554972f63a"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/adjustable.py",
+    "sha256": "e897f494dff5ffb54ae1ce966b4b822f2d60414659da6491bad37cc15905d1d9"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/contracts.py",
+    "sha256": "01a357df9d514c82ed3d85c54e50d827f5490e7eeb6a21ae2dd2395d522ab036"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/device_catalog.py",
+    "sha256": "1308f6ff7e319c6cefb6137ef417b739015167bbcacf6932a7d772511cb27044"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/dispersion_compatibility.py",
+    "sha256": "e730d2324c63abd13b68e63a3b9df5e7623e669dc877bcd80e84515b4b660539"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/dispersion_design.py",
+    "sha256": "9981e9487b0a0ea34bf84778195dfdf6763e6d59512e7a52e24d398334fb39c0"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/dispersion_inverse.py",
+    "sha256": "1757676c3551b1b78c095b354efc0cb903bf2d84922f1458191c5798836edcdb"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/dispersion_multisupervision.py",
+    "sha256": "7eb5f5f9e40190cf7989bb72effcd45822d972fb96e896adc5591d73387494c0"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/dispersion_store.py",
+    "sha256": "d78098208aa19465cde1ac0c4aebda0404b2c8199a7534a88e568e3715e0b05a"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/raw_store.py",
+    "sha256": "a5ea2c9e7a14decdf21d3d34571caa0550aa690dbd5bcd14389a92ab74865490"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/real_laser_scan.py",
+    "sha256": "e225b0ab08db102e5cc264053cf98aaa05220a3dd11ac654aee03c2ba4cefda3"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/second_dataset.py",
+    "sha256": "1b663b5c9efa82f99aff5e58e6be92d6d38b5f897dc7e6def50db043a83385fc"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/second_dataset_compatibility.py",
+    "sha256": "178eaf0af2bf2b19795ee54719c360982a253e408f8c1bebf9d50325a055b2d6"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/second_dataset_inverse.py",
+    "sha256": "4064ab08355989d065522255c09df62e4b82cac388e5ab864e61fc1356419e7e"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/second_dataset_multisupervision.py",
+    "sha256": "c1940b7ccb0e1297eebe6199460f7adc438754f0f386134aeaba70390d6eb61c"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/single_pulse_design.py",
+    "sha256": "e50ea3dfa82de8fed7025523d9a3fc2ab8500464b6b8ce2521ac9e1e514ff075"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/single_pulse_store.py",
+    "sha256": "dd8008f1ce4305b5e494cddca97a72062e361506c2841e19684d6e55075bf143"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/task_a_sampling.py",
+    "sha256": "ce0d56c30141b002f84a6c786efb21a5848d02c73ca5097dc9b37d7b08fac826"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/data/ten_oc.py",
+    "sha256": "dbb8dc79e061dbb162be844128cc1c46136f6a41a0da6dcef7a9b897c11832a9"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/evaluation/__init__.py",
+    "sha256": "844f13aa44c000a50d0b28013111524f6be1980075cc275a8a296f1b8a19179c"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/evaluation/dispersion.py",
+    "sha256": "897daac121a4b9643f5cc7c69849b8410e6fd3680e00c4171f79c4bb0e4aa181"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/evaluation/dispersion_freeze.py",
+    "sha256": "de210c0f119f00b5bea3e7d775c1bed82a68b2fd10f443ba9db14538e58c72c6"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/evaluation/task_a.py",
+    "sha256": "fd955e48be2977684df7f9d02074f11e93949c20cf68647fae7ea2591d27ee8f"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/__init__.py",
+    "sha256": "ad02ef547a700019d851b21ce21ec9e8be66f62b282eafbb5a299bed76daef07"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/adjustable.py",
+    "sha256": "7953b2843a44d562eb7db61590bfe942fc2de6031df9583d605442867fd1e7a4"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/adjustable_v3.py",
+    "sha256": "be64d525d427b4b61fb1ff488863dfe466ac91d9c149eb9a6b89c5d44a2607e9"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/conditional_mlp.py",
+    "sha256": "29b28bff5f8f4d341249391509be0bdba66fea084506b844304ddbdbd04224c4"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/device_setup.py",
+    "sha256": "722421a00c4b72317ecc43dcb0e5ea22fc0dc9a1433ef026fc0d24654c3c4e8b"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/dispersion_posterior.py",
+    "sha256": "324204f6d1b069e19c7afcda24411c45d27a68379604e71ae78734d503398fc0"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/dual_domain_encoder.py",
+    "sha256": "7531310dcd73409cf31180de91618f5819d0f13b1adccadc9ff56eeb51816df9"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/edm.py",
+    "sha256": "fbcd57ef7b7d23d303067bb1efbf1df4dd3cfc0f429c232fb5569c39c8555f43"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/hybrid.py",
+    "sha256": "dec1c6f70ad616c93b5bc0fe0e3c31b8eb10b1e160cc1e6044f34316c5a7d81f"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/ilr4m.py",
+    "sha256": "f54079aae9eba3194de8c9d806696dc343504c741b54257e58f8c688eb9d70ee"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/posterior_diffusion.py",
+    "sha256": "4e56645f8d6c085074e794a6f5eebe8716fea30906a72bc210ceb41ce39c5b69"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/rectified_flow.py",
+    "sha256": "f54c357005e3c348b51daab39c76e9691fbb7cd1ac5b57a81cb57ae86f3f60e1"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/model/second_dataset_posterior.py",
+    "sha256": "6e755d68f54c5cf944b64900f3346a2d88de3e531db833bc1c0da13964a603ce"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/physics/__init__.py",
+    "sha256": "d34016b555fe8d94ca2ce417540dcfcca2317a40aa40252775edb9f4d498954d"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/physics/measurement_operators.py",
+    "sha256": "2685ca0dc7ec440239d3903f47748c0f94b4dc97afb85c34d1e656ed2f87a79e"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/physics/observables.py",
+    "sha256": "43e897f6f8fdaa0c89745c55497c42e7b6efe6477b66aa566d4e90fcabc99bc4"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/release/__init__.py",
+    "sha256": "a4978ab126cad850f35c259648fffee9cd8f605cc3c7ddf4b22436ef4bab8c1f"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/release/manifest.py",
+    "sha256": "56689e69b5a5d3b2b491ed7dcc740a702a3061377002e4b2debf29ffbd0b7b5e"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/__init__.py",
+    "sha256": "3957ccaf992a853e71ca5be6e47a7a005ea01ea991af35a4a940b064683b77ca"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/cnt_laser_torch.py",
+    "sha256": "3b6e78230f28edc7f1d2c32891e8da734595794a7512d4a91e7aa70be43f8bf0"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/convergence.py",
+    "sha256": "56de86cbabedf8814fd95b6630a0109a300847df0b3f218c1d409b2e95ef988a"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/dispersion_laser.py",
+    "sha256": "e95b589722766e9af2a1082ef831e671005bc9ed9aca66373755a1fb2f8a4320"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/four_length.py",
+    "sha256": "91242f9e5277d56f00c9b02b11866bde25266e247692ba1cbe58dcb752920547"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/laser_s_oc_batch.py",
+    "sha256": "824517baac8d68b34837c3b38ffdca1f3ea50dd57710347d3cafbda40b86114d"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/laser_s_torch.py",
+    "sha256": "adc3cb3e25cb9d9ab4c99d49ed85d9577f5be43dcc6ba6890d943394ae97539c"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/single_pulse.py",
+    "sha256": "f51852178a8a8ead906743bb4d163c1b6e1ee02a7184054ddf0409855c3637bf"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/simulator/torch_four_length.py",
+    "sha256": "95b34402bfc05f8c11b8cda18ee441d6f2c471ed772eaccaa0427bd96ae0041e"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/training/__init__.py",
+    "sha256": "a066d9b59d839f78acf1da0510845bfe6ef9553e5f29572de5a235e0c6ea89b9"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/training/continuous.py",
+    "sha256": "5e795af140dde1eeae3831056540c602180ade5467088cd9e4f90fd54dcea885"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/training/dispersion_physics.py",
+    "sha256": "4378276b5b9f4d751d3df4ff602a27232749cf0ad6cb9bb2cf5e5106c1c7cb7d"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/training/hybrid.py",
+    "sha256": "5f46133ccc32bed29a7889693e4fa3eafc39ab8672373420a6beaf7fafed0aac"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/laser_inv/training/task_a_single.py",
+    "sha256": "db2a9af1db671afce8fe70df629616a1f70c7fb4851090985d3821354b486508"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/build_second_dataset_compatible_labels.py",
+    "sha256": "6d7460f00a4453012c4374189869343728449c976eacf142203f2b68718e0153"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/build_second_dataset_test_manifest.py",
+    "sha256": "9e7787ce236d5fd50c051e00dfdc527cc47c1530af5bb51de713619cd3781bc7"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/cache_second_dataset_steady_states.py",
+    "sha256": "dc3e2414ceb477555e87f61d55a836fe2db3df58f3b028a9a2f76f74fdd272e2"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/cap_second_dataset_compatible_labels.py",
+    "sha256": "8db30cecfe8e8f5fedc2bb5b000ddb6f67508667bda0b873df2719de0e7bf0ce"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/evaluate_second_dataset_candidates.py",
+    "sha256": "6d389746864812d5722a2bc7d7d113fb58e178f5be5ecf32ab558dc6379f2de8"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/launch_second_dataset_physics.py",
+    "sha256": "c397a78fdb3e5babe51bf668d61031d3c551315e20d6814c0e0aa96f77485812"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/train_dispersion_inverse.py",
+    "sha256": "b7c2978ea8834107092749acae95765dee4db00c68eb78401c52b81aa8446bf1"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/train_second_dataset_inverse.py",
+    "sha256": "9d6d0b300cec541624a4e70a68f4e5b9acadd743ddf9a4cd993b35cccf6e4474"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/train_second_dataset_multisupervision.py",
+    "sha256": "b56c127f8a1a7e784457f229929944b66191f136a24e67790f0fe96d78f1fe30"
+  },
+  {
+    "path": "short_cavity/second_physics_tail_v1/scripts/train_second_dataset_physics.py",
+    "sha256": "dc98f43d67268ef66594f1940b178db592c192b3b6b8073e6edb0177c5078e0a"
+  }
+]
