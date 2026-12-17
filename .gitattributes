@@ -1,0 +1,3 @@
+# Preserve the evidence fingerprints when checking out a release on Windows.
+* -text
+

@@ -48,8 +48,11 @@ def check(data,tmp):
     for n,sys in ((5,"long"),(6,"short")):
         out=tmp/"comparison"/sys
         report=compare(sys,tmp/"replay"/sys,data/"measured",out)
-        for f in sorted(out.glob("*.csv")):
-            check_csv(f,data/"comparison"/sys/f.name)
+        tables={"cases.csv","comparison_per_seed.csv","target_ac.csv","target_osa.csv","record_ac.csv","record_osa.csv"}
+        reference=data/"comparison"/sys
+        assert {f.name for f in out.glob("*.csv")}==tables=={f.name for f in reference.glob("*.csv")}
+        for name in sorted(tables):
+            check_csv(out/name,reference/name)
         examples=report["examples"]
         assert len(examples)==4
         for r in examples:
@@ -60,8 +63,6 @@ def check(data,tmp):
             for col,key in (("EDF (m)","EDF_m"),("SMF (m)","SMF_m"),("Pump (mW)","pump_mW")):
                 assert p[col]==format(r[key],".5f")
             assert p["OC"]==format(r["OC"],".0%")
-        for k,suffix in enumerate(("target_ac","target_osa","record_ac","record_osa"),1):
-            check_csv(out/(suffix+".csv"),data/f"figures/Fig{n}/fig{n}d{k}_{suffix}.csv")
         match=examples[0]
         print(sys,"retrospective:",match["model"],match["number"],"target rank",match["target_rank"])
 

@@ -97,7 +97,7 @@ Use a machine with Linux and CUDA for the timing reproduction. The timed interva
 
 ```bash
 python analysis/benchmark_inference.py --project "$X/evaluation" --dataset "$L" \
-  --index "$D/formal/formal_run_index.json" --manifest "$D/formal/test_manifest_50_long.json" \
+  --index "$X/evaluation/formal_run_index.json" --manifest "$D/formal/test_manifest_50_long.json" \
   --release "$F/long_cavity" --out "$W/timing" --device cuda:0
 ```
 
@@ -107,8 +107,8 @@ python analysis/benchmark_inference.py --project "$X/evaluation" --dataset "$L" 
 python analysis/check_gradients.py long "$F/long_cavity" "$W/long_gradients.csv"
 python analysis/check_gradients.py short "$V" "$W/short_gradients.csv"
 PYTHONPATH="$F/long_cavity" python analysis/replay_fig2b.py "$L" \
-  "$D/figures/Fig2/source_ledger_M1_obs0.json" "$W/fig2b.json"
-python analysis/replay_fig2c.py "$D/figures/Fig2/m6ca_obs31.json" "$U" "$W/fig2c"
+  "$X/evaluation/ledgers/long/M1/observation_0000_21ca56e47eb4e9b86368-23202.json" "$W/fig2b.json"
+python analysis/replay_fig2c.py "$X/evaluation/ledgers/short/M6c-A/observation_0031_a879e78bc38de25d822951d2c83c0f7c1ce2fa6af20bed84d1a24d1d0d7646e2.json" "$U" "$W/fig2c"
 ```
 
 The Fig. 2b script uses CUDA. The Fig. 2c script regenerates the additional example at candidate index 18 on CPU. The other displayed curves and their seed checks are in the companion deposit. The derivative check compares local derivatives on fixed solver branches. It is independent of the training loss.

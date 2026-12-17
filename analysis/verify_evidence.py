@@ -2,13 +2,14 @@
 import sys,hashlib,json
 if not __debug__: raise RuntimeError('Use Python without -O to enable the checks.')
 from pathlib import Path
-def J(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 from collections import Counter,defaultdict
 import tarfile,csv,math,statistics
 import numpy as np
 target=Path(sys.argv[1])/'source_tables'
 src=Path(sys.argv[1])/'formal'
-ds=J(src/'formal_run_index.json')['models']
+with tarfile.open(src/'formal_evaluation_and_weights.tar.gz','r|gz') as archive:
+    index=next(m for m in archive if m.name=='formal_run_index.json')
+    ds=json.loads(archive.extractfile(index).read().decode('utf-8-sig'))['models']
 fields=['autocorrelation','osa','i0_time','i0_spectrum','width_time','width_spectrum']
 def val(v):return float(v)
 def near(x,y):return math.isclose(float(x),float(y),rel_tol=1e-8,abs_tol=1e-10)

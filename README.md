@@ -4,7 +4,7 @@ Given an intensity autocorrelation and an optical spectrum, the model samples th
 
 ## Setup
 
-Place `code/` and `data/` side by side. Run these commands in Bash with Python 3.12. Training and full held-out evaluation use a CUDA-enabled build of PyTorch 2.4.1.
+Clone this repository as `code/` and extract the matching archive `Training and test data for ultrafast laser parameter inversion.zip` next to it. The two directories `code/` and `data/` should have the same parent. Run these commands in Bash with Python 3.12. Training and full held-out evaluation use a CUDA-enabled build of PyTorch 2.4.1.
 
 ```bash
 cd code
@@ -35,6 +35,7 @@ To check the stored test results without training, run
 
 ```bash
 python analysis/verify_evidence.py "$D"
+python analysis/bootstrap.py "$D"
 python case_replay/check_results.py "$D"
 ```
 

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+local-data/
+runs/
+*.pt
+*.npz
+*.tar
+*.tar.gz
+*.zip
+
