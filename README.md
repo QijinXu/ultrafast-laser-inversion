@@ -2,7 +2,9 @@
 
 The model maps a temporal trace and an optical spectrum to candidate cavity configurations. Each configuration specifies the output-coupling ratio, two fibre lengths and pump power. DS and CS denote dissipative and conventional soliton pulses. The paths use `long` and `short` for DS and CS, respectively.
 
-[Download the data and model weights from Google Drive](https://drive.google.com/file/d/1dBd2QlZOkGlrpOjHnwqXclWgVsvLnepg/view?usp=sharing).
+[Download the data and model weights from Google Drive](https://drive.google.com/file/d/1U7qrchkFBqE_sF4o4OwpofVGOalQiYsi/view?usp=sharing).
+
+Archive SHA-256: `b19e94825467478962b8b5af2e419f3d1362a7fc560a2bdad441eb74e21316a8`.
 
 ## Setup
 
