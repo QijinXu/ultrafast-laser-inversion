@@ -109,7 +109,7 @@ def get_rows(path):
         return [{k:(v if k=="model" else int(v) if k in {"number","source_index","stable_seeds","target_rank","eligible"} else float(v)) for k,v in row.items()}for row in csv.DictReader(f)]
 
 
-def compare(system,root,measured,dest):
+def compare(system,root,measured,dest,*,settings_audit=False):
     dest.mkdir(parents=True,exist_ok=True)
     frozen=read(root/"selection_before_measurement.json")
     assert frozen["ranking_sha256"]==sha(root/"target_ranking.csv")
@@ -122,7 +122,11 @@ def compare(system,root,measured,dest):
         ac=field["acf"];osa=field["osa"]
     refs=recorded(system,measured,delay,wave)
     ta,ya,wl,ys,meta=refs
-    bench=read(measured/"bench.json")[system]
+    if settings_audit:
+        bench=read(measured/"bench.json")[system]
+        required={"pump_mW","oc"} | ({"edf_m","smf_m"} if system=="long" else {"group_index","rf_peak_Hz"})
+        if not required.issubset(bench):
+            raise ValueError("The optional settings audit requires the full experimental metadata.")
     def project(y,s):
         return np.interp(ta,delay,y),np.interp(wl,wave,s)
     target_errors=errors(*project(ac,osa),refs)
@@ -137,10 +141,21 @@ def compare(system,root,measured,dest):
                 runs.append({**cmp,"peak_nm":peak_nm})
                 records.append(dict(model=r["model"],number=r["number"],seed=seed,**runs[-1]))
         for key in runs[0]:r["measured_"+key]=float(np.median([q[key] for q in runs]))
-        r["oc_match"]=r["OC"]==bench["oc"]
-        r["parameter_distance"]=bench_error(system,bench,r)
-        r["curve_distance"]=.5*(r["measured_ac_relative"]+r["measured_osa_relative"])
-        r["joint_distance"]=r["parameter_distance"]+r["curve_distance"]
+        if settings_audit:
+            r["oc_match"]=r["OC"]==bench["oc"]
+            r["parameter_distance"]=bench_error(system,bench,r)
+            r["curve_distance"]=.5*(r["measured_ac_relative"]+r["measured_osa_relative"])
+            r["joint_distance"]=r["parameter_distance"]+r["curve_distance"]
+    if not settings_audit:
+        # Reconstruct both instrumental curves before comparing widths, with no hardware ranking.
+        report=dict(case=system,seed_runs=len(records),experimental=meta,target_vs_record=target_errors)
+        (dest/"summary.json").write_text(json.dumps(report,indent=2,allow_nan=False),encoding="utf8")
+        save_rows(dest/"cases.csv",ordered)
+        save_rows(dest/"comparison_per_seed.csv",records)
+        for stem,x,y,axis in [("ac",ta,ya,"delay_ps"),("osa",wl,ys,"wavelength_nm")]:
+            np.savetxt(dest/f"record_{stem}.csv",np.column_stack([x,y]),delimiter=",",
+                       header=axis+",record",comments="",fmt="%.16g")
+        return report
     chosen=choose(ordered,system)
     for n,z in enumerate(chosen,1):z["display"]=n
     for z in ordered:z.setdefault("display",0)
@@ -181,9 +196,8 @@ if __name__=="__main__":
     a.add_argument("case_replay",type=Path)
     a.add_argument("measured",type=Path)
     a.add_argument("output",type=Path)
+    a.add_argument("--settings-audit",action="store_true",help="Reproduce the optional hardware-distance diagnostic with complete metadata.")
     args=a.parse_args()
     for name in ("long","short"):
-        info=compare(name,args.case_replay/name,args.measured,args.output/name)
-        match=info["examples"][0]
-        print(name,info["eligible"],"stable",match["model"],match["number"],match["joint_distance"])
-
+        info=compare(name,args.case_replay/name,args.measured,args.output/name,settings_audit=args.settings_audit)
+        print(name,info["seed_runs"],"simulations compared with the measured curves")

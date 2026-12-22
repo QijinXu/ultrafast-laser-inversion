@@ -1,4 +1,4 @@
-"""Build the quantitative panels of Figs. 5–6 and the operator comparison of Fig. S5."""
+"""Plot training-neighbour and curve-distance diagnostics. For paper figures use analysis/manuscript/plot_widths.py."""
 from pathlib import Path
 import argparse
 import csv
@@ -44,7 +44,7 @@ def library(root,folder,n):
     assert len(ds)==(3200 if n==5 else 4307)
     assert ds==sorted(ds,key=lambda a:(float(a["sum_MAE"]),a["id"]))
     x,y=np.array([[100*float(a[k])for k in ("temporal_MAE","spectral_MAE")]for a in ds[:10]]).T
-    with (folder/f"fig{n}b_neighbours.csv").open('w',newline='',encoding='utf8')as f:
+    with (folder/f"neighbours_{n}.csv").open('w',newline='',encoding='utf8')as f:
         w=csv.DictWriter(f,fieldnames=list(ds[0]));w.writeheader();w.writerows(ds[:10])
     fig=plt.figure(figsize=(297.06/72,283.66/72),dpi=120)
     ax=fig.add_axes([.247,.194,.70,.745])
@@ -54,7 +54,7 @@ def library(root,folder,n):
     ax.yaxis.set_major_locator(MaxNLocator(nbins=4,steps=[1,2,4,5,10]))
     for a in (ax.xaxis,ax.yaxis):a.set_major_formatter(FormatStrFormatter("%.2f"))
     ax.set(xlabel="ACF MAE (%)",ylabel="Spectrum MAE (%)")
-    save(fig,folder,f"fig{n}b")
+    save(fig,folder,f"neighbours_{n}")
 
 
 def aperture(root,folder):
@@ -112,7 +112,7 @@ def configurations(chosen,folder,n):
         ax.set(xticks=x,xlim=(.52,4.48),xlabel="Configuration",ylabel=lab)
         ax.tick_params(labelsize=14.3)
         fig.text(left-.028,.867,["(i)","(ii)","(iii)"][i],fontsize=16,weight="bold")
-    save(fig,folder,f"fig{n}c")
+    save(fig,folder,f"curve_distance_{n}_parameters")
 
 
 def one_curve(values,db):
@@ -155,7 +155,7 @@ def curves(source,folder,n):
                 kwargs=dict(marker=MARKS[k],markevery=indices,markerfacecolor="white",
                             markersize=3.9,markeredgewidth=.85)
             ax.plot(x,fit,color=COLORS[k],lw=1.45 if i<3 else 2.,ls=DASHES[k],**kwargs)
-        save(fig,folder,f"fig{n}d{i}")
+        save(fig,folder,f"curve_distance_{n}_trace_{i}")
 
 
 def main():
@@ -165,13 +165,18 @@ def main():
     ap.add_argument("--targets-only",action="store_true")
     args=ap.parse_args()
     root=args.data
+    separate=root/"cases_audit"/"curve_distance"
+    diagnostics=separate if separate.is_dir() else root/"comparison"
     args.dest.mkdir(parents=True,exist_ok=True)
     aperture(root,args.dest)
     for k,n in [('long',5),('short',6)]:
         library(root,args.dest,n)
         if args.targets_only:continue
-        folder=root/"comparison"/k
-        chosen=read(folder/"summary.json")["examples"]
+        folder=diagnostics/k
+        chosen=read(folder/"summary.json").get("examples")
+        if chosen is None:
+            print("Use analysis/manuscript/plot_widths.py for the width-based manuscript panels.")
+            continue
         configurations(chosen,args.dest,n)
         curves(folder,args.dest,n)
 

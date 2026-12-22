@@ -19,7 +19,10 @@ from rank import save_rows
 def run(formal,measure,case,dest):
     assert (case/"selection_before_measurement.json").exists()
     b=read(measure/"bench.json")["long"]
-    h=tuple(b[k] for k in ("edf_m","smf_m","pump_mW","oc"))
+    keys=("edf_m","smf_m","pump_mW","oc")
+    if not set(keys).issubset(b):
+        raise ValueError("This optional control lookup requires the reproduction metadata. Use check_results.py for the width analysis.")
+    h=tuple(b[k] for k in keys)
     with np.load(case/"target.npz") as z:
         tau= z["delay_ps"]
         wl= z["wavelength_nm"]
